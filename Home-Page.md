@@ -3,9 +3,11 @@
 # Ejemplo de la Wiki principal
 
 ## Tabla de contenidos 
-[Introducción](#intro)  
+[Introducción](#intro) 
+[Titulo 2](#titulo-2) 
 ...snip...    
 <a name="intro"/>
+<a name="titulo-2"/>
 
 
 ***
@@ -32,14 +34,11 @@ Todo esto fue realizada gracias a la colaboración de los siguientes estudiantes
     Se harán uso de referencias en formato APA para el trabajo en cuestión.
 </blockquote>
 
-
 ***
 ![line]
-
 ***
-## `Titulo 2`
 
-
+## Titulo 2
 
 Esta es la manera en que se coloca un código, especificando su lenguaje primero
 ```python
