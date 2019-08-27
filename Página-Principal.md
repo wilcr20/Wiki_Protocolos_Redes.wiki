@@ -46,7 +46,7 @@ Todo este trabajo de investigación fue realizado gracias a la colaboración de 
 ***
 
 # Protocolos de enrutamiento
-
+ MARCO
  Colocar pequeña descripción de que es enrutamiento aca , y mencionar brevemente los protoccolos
 
 ## Protocolo OSPF
@@ -66,7 +66,7 @@ print s
 ***
 
 # Fortaleza de los Algoritmos
-
+  HECTOR
 ### Protocolo OSPF
 Fortalezas
 
@@ -78,7 +78,7 @@ Fortalezas
 ***
 
 # Implementación de los Algoritmos
-
+WILFRED
 ### Protocolo OSPF
 Implemntacion
 
@@ -91,7 +91,7 @@ Implementacion
 ***
 
 # Ejemplos con Packet Tracer
-
+WILFRED
 ### Protocolo OSPF
 PT
 
