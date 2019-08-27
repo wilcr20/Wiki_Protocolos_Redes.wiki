@@ -87,9 +87,7 @@ De acuerdo a la referencia 1 :v, para lograr crear y mantener una estructura de 
 **4. Ejecutar el algoritmo SPF:** Los enrutadores ejecutarán el algoritmo SPF y a continuación crearse el árbol SPF.<br><br>
 **4. Crear la tabla de enrutamiento:** De acuerdo al árbol SPF, generado en el paso anterior, las mejores rutas obtenidas se insertarán en la tabla de enrutamiento. De este modo las decisiones de enrutamiento se tomarán de acuerdo a las entradas de dicha tabla de enrutamiento.<br><br>
 
-
 ## Protocolo IGRP
-Implementacion
 
 
 ***
@@ -111,7 +109,10 @@ PT
 # Referencias
 Usando APA (ahorita esta sin apa :v)
 
-1. Implementing Cisco IP Routing (ROUTE) Foundation Learning Guide: (CCNP ROUTE 300-101)
+1. Implementing Cisco IP Routing (ROUTE) Foundation Learning Guide: (CCNP ROUTE 300-101).By Diane Teare, Bob Vachon, Rick Graziani. Published Jan 15, 2015 by Cisco Press. Part of the Foundation Learning Guides series.
+2. 
+3. 
+4. 
 
 
 
