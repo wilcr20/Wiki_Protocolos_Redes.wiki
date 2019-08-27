@@ -88,7 +88,8 @@ De acuerdo a la referencia 1 :v, para lograr crear y mantener una estructura de 
 **4. Crear la tabla de enrutamiento:** De acuerdo al árbol SPF, generado en el paso anterior, las mejores rutas obtenidas se insertarán en la tabla de enrutamiento. De este modo las decisiones de enrutamiento se tomarán de acuerdo a las entradas de dicha tabla de enrutamiento.<br><br>
 
 ## Protocolo IGRP
-
+En base a información tomada de la referencia 2 :v con base al protocolo IGRP, se menciona que lo que se requiere para que funcione un modelo en IGRP es que todos los enrutadores utilicen el mismo número AS. AS se refiere a un número asignado a una empresa u organización registra en la red. <br>
+Para realizar la configuración de IGRP se hace uso de un comando de configuración global y a continuación ejecutar 4 comandos de red que coincidirán con las interefaces habilitadas para usar IPRG.
 
 ***
 ![line]
@@ -110,7 +111,7 @@ PT
 Usando APA (ahorita esta sin apa :v)
 
 1. Implementing Cisco IP Routing (ROUTE) Foundation Learning Guide: (CCNP ROUTE 300-101).By Diane Teare, Bob Vachon, Rick Graziani. Published Jan 15, 2015 by Cisco Press. Part of the Foundation Learning Guides series.
-2. 
+2. https://www.learncisco.net/courses/ccna/part-6-rip-igrp-and-static-routes/rip-and-igrp.html
 3. 
 4. 
 
