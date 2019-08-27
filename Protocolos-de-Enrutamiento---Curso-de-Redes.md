@@ -46,9 +46,9 @@ Todo este trabajo de investigación fue realizado gracias a la colaboración de 
 ***
 
 # Protocolos de enrutamiento
- MARCO
- Colocar pequeña descripción de que es enrutamiento aca , y mencionar brevemente los protoccolos
 
+ Colocar pequeña descripción de que es enrutamiento aca , y mencionar brevemente los protoccolos
+ MARCO
 ## Protocolo OSPF
 Info
 
