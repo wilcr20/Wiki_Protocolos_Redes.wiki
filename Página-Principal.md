@@ -52,7 +52,7 @@ Todo este trabajo de investigación fue realizado gracias a la colaboración de 
 ## Protocolo OSPF
 Info
 
-## Protocolo OSPF
+## Protocolo IGRP
 Info
 
 Esta es la manera en que se coloca un código, especificando su lenguaje primero
@@ -70,7 +70,7 @@ print s
 ### Protocolo OSPF
 Fortalezas
 
-### Protocolo OSPF
+### Protocolo IGRP
 Fortalezas
 
 ***
@@ -82,7 +82,7 @@ Fortalezas
 ### Protocolo OSPF
 Implemntacion
 
-### Protocolo OSPF
+### Protocolo IGRP
 Implementacion
 
 
@@ -95,7 +95,7 @@ Implementacion
 ### Protocolo OSPF
 PT
 
-### Protocolo OSPF
+### Protocolo IGRP
 PT
 
 
