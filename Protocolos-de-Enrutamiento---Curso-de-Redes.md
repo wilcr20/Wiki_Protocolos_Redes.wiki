@@ -48,7 +48,7 @@ Todo este trabajo de investigación fue realizado gracias a la colaboración de 
 # Protocolos de enrutamiento
 
  Colocar pequeña descripción de que es enrutamiento aca , y mencionar brevemente los protoccolos
- MARCO
+ MARCO ... recordar referencia APA
 ## Protocolo OSPF
 Info
 
@@ -66,7 +66,7 @@ print s
 ***
 
 # Fortaleza de los Algoritmos
-  HECTOR
+  HECTOR (ventajas, seguridad) ... recordar referencia APA
 ### Protocolo OSPF
 Fortalezas
 
