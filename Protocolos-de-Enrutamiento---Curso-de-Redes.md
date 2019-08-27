@@ -78,11 +78,17 @@ Fortalezas
 ***
 
 # Implementación de los Algoritmos
-WILFRED
-### Protocolo OSPF
-Implemntacion
 
-### Protocolo IGRP
+## Protocolo OSPF
+De acuerdo a la documentación oficial desde la página web de Cisco, para lograr crear y mantener una estructura de enrutamiento válida, es necesario seguir la siguiente estructura a continuación: <br><br>
+**1. Establecer adyacencia entre los vecinos:** Los enrutadores presentes para OSPF deben de mantener una adyacencia con sus vecinos para así lograr mantener una comunicación y envío de información. Cada enrutador enviará paquetes Hello para determinar si existen interfaces habilitadas para OSPF, y así hallar vecinos en los enlaces. Si hay algún vecino presente, se realizara la conexión de adyancencia entre vecinos. <br><br>
+**2. Intercambio de anuncios de estado de enlace:** Luego de realizar el proceso de adyacencias, los enrutadores intercambiarán anuncios de estado de enlace (LSA). Estos estados de enlaces contendrán la información del estado y costo de cada enlace conectado directamente. Y el proceso d envíos de LSA se repetirá hasta que todos los enrutadores se halles "inundados" con dichas inforamciones.<br><br>
+**3. Crear la tabla de topología:** Con base a los LSA recibidos en los enrutadores, se generará una tabla de topología(LSDB). Esta tabla generada contendrá toda la información referida sobre la topología de la red, y es sumamente necesario que todos los enrutadores posean la misma información en sus LSDB.<br><br>
+**4. Ejecutar el algoritmo SPF:** Los enrutadores ejecutarán el algoritmo SPF y a continuación crearse el árbol SPF.<br><br>
+**4. Crear la tabla de enrutamiento:** De acuerdo al árbol SPF, generado en el paso anterior, las mejores rutas obtenidas se insertarán en la tabla de enrutamiento. De este modo las decisiones de enrutamiento se tomarán de acuerdo a las entradas de dicha tabla de enrutamiento.<br><br>
+
+
+## Protocolo IGRP
 Implementacion
 
 
