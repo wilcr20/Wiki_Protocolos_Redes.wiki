@@ -89,7 +89,8 @@ De acuerdo a la referencia 1 :v, para lograr crear y mantener una estructura de 
 
 ## Protocolo IGRP
 En base a información tomada de la referencia 2 :v con base al protocolo IGRP, se menciona que lo que se requiere para que funcione un modelo en IGRP es que todos los enrutadores utilicen el mismo número AS. AS se refiere a un número asignado a una empresa u organización registra en la red. <br>
-Para realizar la configuración de IGRP se hace uso de un comando de configuración global y a continuación ejecutar 4 comandos de red que coincidirán con las interefaces habilitadas para usar IPRG.
+Para realizar la configuración de IGRP se hace uso de un comando de configuración global y a continuación ejecutar 4 comandos de red que coincidirán con las interefaces habilitadas para usar IGRP. <br>
+El IGRP hace uso de una métrica calculada de acuerdo al ancho de banda, el retraso, la carga y la confiabilidad. El retraso y el ancho de banda no son valores medidos, sino que se configuran a través de los subcomandos de interfaz. Los enrutadores habilitados con IGRP deben enviar toda o parte de su tabla de enrutamiento en un mensaje de actualización de enrutamiento, a intervalos de 90 segundos y a cada uno de sus enrutadores vecinos. Estas actualizaciones periódicas se realizan con el fin de hallar nuevos enrutadores (destinos) o detectar fallas.<br><br>
 
 ***
 ![line]
