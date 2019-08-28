@@ -79,11 +79,7 @@ El protocolo IGRP permite que varios gatewayes coordinen su encaminamiento. Las 
 **4.** La división de tráfico entre varias rutas paralelas cuando son de conveniencia apenas similar.<br><br>
 **5.** Tener en cuenta las tasas de errores y el nivel de tráfico en distintos trayectos.<br><br>
 
-Esta es la manera en que se coloca un código, especificando su lenguaje primero
-```python
-s = "Python syntax highlighting"
-print s
-```
+
 
 ***
 ![line]
