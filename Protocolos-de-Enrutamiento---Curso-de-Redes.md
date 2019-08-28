@@ -70,16 +70,17 @@ Es un protocolo de direccionamiento de tipo enlace-estado, desarrollado para las
 **1.** En comparación con los protocolos de direccionamiento de distancia-vector como el protocolo de información de direccionamiento (RIP), OSPF es más adecuado para servir entre redes heterogéneas de gran tamaño. OSPF puede recalcular las rutas en muy poco tiempo cuando cambia la topología de la red.<br><br>
 **2.** Con OSPF, puede dividir un sistema autónomo (AS) en áreas y mantenerlas separadas para disminuir el tráfico de direccionamiento de OSPF y el tamaño de la base de datos de enlace-estado de cada área.<br><br>
 **3.** OSPF proporciona un direccionamiento multivía de coste equivalente. Se pueden añadir rutas duplicadas a la pila TCP utilizando saltos siguientes distintos.<br><br>
-
-### Protocolo IGRP
-El protocolo IGRP permite que varios gatewayes coordinen su encaminamiento. Las metas son las siguientes:<br><br>
+### Ejemplo:
+![](http://www.redescisco.net/images/topolOSPF.png)
+## Protocolo IGRP (Interior Gateway Routing Protocol)
+Permite que varios gatewayes coordinen su encaminamiento. Las metas son las siguientes:<br><br>
 **1.** Ruteo estable aún en redes muy grandes o complejas. Ningunos loopes de la encaminamiento deben ocurrir, incluso durante los transeúntes.<br><br>
 **2.** Respuesta rápida a los cambios en la topología de la red.<br><br>
 **3.** Tara baja. Es decir, IGRP en sí no debe usar más banda ancha de la que necesita realmente para realizar su tarea.<br><br>
 **4.** La división de tráfico entre varias rutas paralelas cuando son de conveniencia apenas similar.<br><br>
 **5.** Tener en cuenta las tasas de errores y el nivel de tráfico en distintos trayectos.<br><br>
-
-
+### Ejemplo:
+![](https://www.cisco.com/c/dam/en/us/support/docs/ip/interior-gateway-routing-protocol-igrp/26825-figure1.gif)
 
 ***
 ![line]
@@ -132,9 +133,11 @@ PT
 
 1. Implementing Cisco IP Routing (ROUTE) Foundation Learning Guide: (CCNP ROUTE 300-101).By Diane Teare, Bob Vachon, Rick Graziani. Published Jan 15, 2015 by Cisco Press. Part of the Foundation Learning Guides series.
 2. https://www.learncisco.net/courses/ccna/part-6-rip-igrp-and-static-routes/rip-and-igrp.html
-3. http://cisco.com/c/es_mx/support/docs/ip/interior-gateway-routing-protocol-igrp/26825-5.pdf
-4. https://www.ibm.com/support/knowledgecenter/es/ssw_ibm_i_71/rzajw/rzajwospf.htm
-5. https://ccgrupo6.webcindario.com/expo10.pdf
+3. Cisco Support. (2017). Introducción a IGRP. 2019, de Cisco Sitio web: https://www.cisco.com/c/es_mx/support/docs/ip/interior-gateway-routing-protocol-igrp/26825-5.pdf
+4. IBM Knowledge Center. (2016). OSPF (Open Shortest Path First). 2019, de IBM Sitio web: https://www.ibm.com/support/knowledgecenter/es/ssw_ibm_i_71/rzajw/rzajwospf.htm
+5. Facultad de Ciencias Matematicas. (2012). Protocolos de enrutamiento dinamico RIP, OSPF, BGP. 2019, de UNMSM EAP. Computación Científica Sitio web: https://ccgrupo6.webcindario.com/expo10.pdf
+
+
 
 
 
