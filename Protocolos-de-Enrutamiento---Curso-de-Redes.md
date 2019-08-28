@@ -129,7 +129,6 @@ PT
 ![line] 
 ***
 # Referencias
-Usando APA (ahorita esta sin apa :v)
 
 1. Implementing Cisco IP Routing (ROUTE) Foundation Learning Guide: (CCNP ROUTE 300-101).By Diane Teare, Bob Vachon, Rick Graziani. Published Jan 15, 2015 by Cisco Press. Part of the Foundation Learning Guides series.
 2. https://www.learncisco.net/courses/ccna/part-6-rip-igrp-and-static-routes/rip-and-igrp.html
