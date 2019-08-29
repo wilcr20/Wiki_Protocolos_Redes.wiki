@@ -133,6 +133,9 @@ PT
 ### Protocolo IGRP
 PT
 
+En el siguiente enlace se podrán descargar la configuración y representación correspondiente a los protocolos EIGRP y OSPF en Cisco Packet Tracer.
+
+Link de descarga: AQUÍ IRÍA EL LINK
 
 ***
 ![line] 
