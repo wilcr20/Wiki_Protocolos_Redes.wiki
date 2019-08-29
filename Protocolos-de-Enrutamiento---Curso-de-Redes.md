@@ -127,20 +127,6 @@ El IGRP hace uso de una métrica calculada de acuerdo al ancho de banda, el retr
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 # Ejemplos con Packet Tracer
 
 ### Protocolo OSPF <br>
@@ -165,26 +151,16 @@ Realizando una demarcación más gráfica del modelo, actualmente se obtendría 
 Finalizando, en el CLI de cada router se ejecutarán los siguientes comandos:
 ![](https://i.imgur.com/lSflQlX.png) 
 
-
-<br>
+<br><br>
 
 ### Protocolo IGRP
-PT
+En el caso del enrutamiento IGRP, se realizará con una arquitectura ejemplo de 2 routers, 2 switches y 4 PC's; tal y como se muestra en la imagen.
+![](https://i.imgur.com/FRuAhPo.png) 
 
-En el siguiente enlace se podrán descargar la configuración y representación correspondiente a los protocolos EIGRP y OSPF en Cisco Packet Tracer.
+Primero, se realizarán las conexiones, entre los dos router serán de tipo serial0/0/0 y para los switches y PC se realzarán con Ethernet. Y además de especificar las direcciones ip's de cada una de las pc´s.
+![](https://i.imgur.com/KyY4BDH.png) 
 
-Link de descarga: AQUÍ IRÍA EL LINK
-
-
-
-
-
-
-
-
-
-
-
+<br><br>
 ***
 ![line] 
 ***
