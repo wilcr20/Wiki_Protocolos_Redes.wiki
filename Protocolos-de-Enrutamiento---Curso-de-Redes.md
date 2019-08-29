@@ -160,6 +160,12 @@ En el caso del enrutamiento IGRP, se realizará con una arquitectura ejemplo de 
 Primero, se realizarán las conexiones, entre los dos router serán de tipo serial0/0/0 y para los switches y PC se realzarán con Ethernet. Y además de especificar las direcciones ip's de cada una de las pc´s.
 ![](https://i.imgur.com/KyY4BDH.png) 
 
+
+A continuación se debe de ingresar en el CLI de cada router y ejecutar los siguientes comandos de manera secuencial <br> y de acuerdo a sus ip's correspondiente para evitar conflictos.<br><br>
+![](https://i.imgur.com/pwYKKkv.png) <br>
+![](https://i.imgur.com/4iGgkcI.png)  <br>
+![](https://i.imgur.com/LYSC3vD.png)<br>
+
 <br><br>
 ***
 ![line] 
