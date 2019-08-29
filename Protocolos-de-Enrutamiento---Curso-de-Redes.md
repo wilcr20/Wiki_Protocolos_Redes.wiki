@@ -128,7 +128,8 @@ El IGRP hace uso de una métrica calculada de acuerdo al ancho de banda, el retr
 # Ejemplos con Packet Tracer
 WILFRED
 ### Protocolo OSPF
-PT
+
+![](https://i.imgur.com/5ZNcvMI.png)
 
 ### Protocolo IGRP
 PT
