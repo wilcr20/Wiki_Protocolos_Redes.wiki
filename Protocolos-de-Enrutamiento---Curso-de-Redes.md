@@ -59,7 +59,7 @@ Puede realizar copias de seguridad de varias interfaces o redes en un router, es
 Los cambios de la red requieren re configuraciones manuales.
 
 ## Dinámico 
-Permite a los routers ajuster los caminos para transmitir los paquetes IP de forma automática.
+Permite a los routers ajustar los caminos para transmitir los paquetes IP de forma automática.
 ### Objetivo
 Descubrir redes remotas y mantener la información de enrutamiento actualizada.
 
@@ -89,10 +89,18 @@ Permite que varios gatewayes coordinen su encaminamiento. Las metas son las sigu
 # Fortaleza de los Algoritmos
   HECTOR (ventajas, seguridad) ... recordar referencia APA
 ### Protocolo OSPF
-Fortalezas
+
+**1.** En comparación con los protocolos de direccionamiento de distancia-vector como el protocolo de información de direccionamiento (RIP), OSPF es más adecuado para servir entre redes heterogéneas de gran tamaño. OSPF puede recalcular las rutas en muy poco tiempo cuando cambia la topología de la red.
+**2.** Puede dividir un sistema autónomo (AS) en áreas y mantenerlas separadas para disminuir el tráfico de direccionamiento de OSPF y el tamaño de la base de datos de enlace-estado de cada área.
+**3.** Proporciona un direccionamiento multivía de coste equivalente. Se pueden añadir rutas duplicadas a la pila TCP utilizando saltos siguientes distintos.
 
 ### Protocolo IGRP
-Fortalezas
+
+**1** El algoritmo DUAL distribuye el cálculo de rutas entre varios routers lo que acelera el proceso y evita la sobrecarga de trabajo.
+**2** Proporciona una red libre de bucles.
+**3** Uso reducido de ancho de banda.
+**4** Configuración sencilla.
+**5** Soporte para diferentes topologías.
 
 ***
 ![line]
