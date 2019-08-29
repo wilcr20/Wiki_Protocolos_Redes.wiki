@@ -87,20 +87,20 @@ Permite que varios gatewayes coordinen su encaminamiento. Las metas son las sigu
 ***
 
 # Fortaleza de los Algoritmos
-  HECTOR (ventajas, seguridad) ... recordar referencia APA
+
 ### Protocolo OSPF
 
-**1.** En comparación con los protocolos de direccionamiento de distancia-vector como el protocolo de información de direccionamiento (RIP), OSPF es más adecuado para servir entre redes heterogéneas de gran tamaño. OSPF puede recalcular las rutas en muy poco tiempo cuando cambia la topología de la red.
-**2.** Puede dividir un sistema autónomo (AS) en áreas y mantenerlas separadas para disminuir el tráfico de direccionamiento de OSPF y el tamaño de la base de datos de enlace-estado de cada área.
-**3.** Proporciona un direccionamiento multivía de coste equivalente. Se pueden añadir rutas duplicadas a la pila TCP utilizando saltos siguientes distintos.
+**1.** En comparación con los protocolos de direccionamiento de distancia-vector como el protocolo de información de direccionamiento (RIP), OSPF es más adecuado para servir entre redes heterogéneas de gran tamaño. OSPF puede recalcular las rutas en muy poco tiempo cuando cambia la topología de la red.<br><br>
+**2.** Puede dividir un sistema autónomo (AS) en áreas y mantenerlas separadas para disminuir el tráfico de direccionamiento de OSPF y el tamaño de la base de datos de enlace-estado de cada área.<br><br>
+**3.** Proporciona un direccionamiento multivía de coste equivalente. Se pueden añadir rutas duplicadas a la pila TCP utilizando saltos siguientes distintos.<br><br>
 
 ### Protocolo IGRP
 
-**1** El algoritmo DUAL distribuye el cálculo de rutas entre varios routers lo que acelera el proceso y evita la sobrecarga de trabajo.
-**2** Proporciona una red libre de bucles.
-**3** Uso reducido de ancho de banda.
-**4** Configuración sencilla.
-**5** Soporte para diferentes topologías.
+**1** El algoritmo DUAL distribuye el cálculo de rutas entre varios routers lo que acelera el proceso y evita la sobrecarga de trabajo.<br><br>
+**2** Proporciona una red libre de bucles.<br><br>
+**3** Uso reducido de ancho de banda.<br><br>
+**4** Configuración sencilla.<br><br>
+**5** Soporte para diferentes topologías.<br><br>
 
 ***
 ![line]
@@ -144,12 +144,16 @@ PT
 3. Cisco Support. (2017). Introducción a IGRP. 2019, de Cisco Sitio web: https://www.cisco.com/c/es_mx/support/docs/ip/interior-gateway-routing-protocol-igrp/26825-5.pdf
 4. IBM Knowledge Center. (2016). OSPF (Open Shortest Path First). 2019, de IBM Sitio web: https://www.ibm.com/support/knowledgecenter/es/ssw_ibm_i_71/rzajw/rzajwospf.htm
 5. Facultad de Ciencias Matematicas. (2012). Protocolos de enrutamiento dinamico RIP, OSPF, BGP. 2019, de UNMSM EAP. Computación Científica Sitio web: https://ccgrupo6.webcindario.com/expo10.pdf
-
-
-
-
-
-
-
-
-
+6. Collado, E. (2009). Características y ventajas de EIGRP. Retrieved from https://www.eduangi.org/node327.html
+7. Colomés, P. (2011). Tipos de áreas en OSPF – RedesCisco.NET. Retrieved from http://www.redescisco.net/sitio/2011/08/11/tipos-de-areas-en-ospf/
+8. Enhanced Interior Gateway Routing Protocol. (2017). Retrieved from https://www.cisco.com/c/en/us/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/16406-eigrp-toc.html
+9. Enhanced Interior Gateway Routing Protocol (EIGRP). (s.f.). Retrieved from https://www.cisco.com/c/en/us/products/ios-nx-os-software/enhanced-interior-gateway-routing-protocol-eigrp/index.html
+10. Froehlich, A. (2016). Comparing Dynamic Routing Protocols. Retrieved from https://www.networkcomputing.com/data-centers/comparing-dynamic-routing-protocols
+11. Guía de diseño de OSPF. (s.f.). Retrieved from https://www.cisco.com/c/es_mx/support/docs/ip/open-shortest-path-first-ospf/7039-1.pdf
+12. IBM Knowledge Center. (s.f.). Retrieved from https://www.ibm.com/support/knowledgecenter/es/ssw_ibm_i_73/rzajw/rzajwospf.htm
+13. Introducción a EIGRP. (s.f.). Retrieved from https://www.cisco.com/c/es_mx/support/docs/ip/enhanced-interior-gateway-routing-protocol-eigrp/13669-1.pdf
+14. Lobato, G. (2014). CURSO 6-1 Explicacion de protocolo EIGRP. YouTube. Retrieved from https://www.youtube.com/watch?v=H4MIhZDTog4
+15. Lobato, G. (2014). CURSO 7-1 Explicacion de protocolo OSPF. YouTube. Retrieved from https://www.youtube.com/watch?v=dwT5du44t_8
+16. Proydesa, R. (s.f.). ¿Qué es y cómo funciona el protocolo EIGRP?. Retrieved from https://www.proydesa.org/portal/index.php/noticias/1764-que-es-y-como-funciona-el-protocolo-eigrp-2
+17. RIP vs OSPF Routing Protocol: What Is the Difference?. (2018). Retrieved from https://community.fs.com/blog/rip-vs-ospf-what-is-the-difference.html
+18. What is EIGRP? Explained with Examples. (2015). Retrieved from https://www.orbit-computer-solutions.com/enhanced-interior-gateway-routing-protocol-eigrp/
