@@ -125,11 +125,48 @@ El IGRP hace uso de una métrica calculada de acuerdo al ancho de banda, el retr
 ![line]
 ***
 
-# Ejemplos con Packet Tracer
-WILFRED
-### Protocolo OSPF
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Ejemplos con Packet Tracer
+
+### Protocolo OSPF <br>
+En primer lugar se montará el modelo con la arquitectura de ejemplo con 3 router, 3 switches y 3 dispositivos terminales (Pc's).
 ![](https://i.imgur.com/5ZNcvMI.png)
+
+A continuación se deberá de configurar cada router para habilitar el uso de las tarjetas de interfaz WAN de puerto serie dual (WIC)
+![](https://i.imgur.com/jJv8zJK.png)
+
+Siguiente, se realizarán las conexiones entre los dispositivos de manera router -> switch -> PC
+![](https://i.imgur.com/CaXdIiY.png) 
+
+Después de realizar las conexiones, se deben configurar las ip's de cada uno de los routers.
+![](https://i.imgur.com/Cj3PF2m.png) 
+
+Se configuaran las direcciones ip de cada dispositivo terminal (PC's)
+![](https://i.imgur.com/SB9fCrM.png) 
+
+Realizando una demarcación más gráfica del modelo, actualmente se obtendría de esta manera:
+![](https://i.imgur.com/VZWqGZo.png) 
+
+Finalizando, en el CLI de cada router se ejecutarán los siguientes comandos:
+![](https://i.imgur.com/lSflQlX.png) 
+
+
+<br>
 
 ### Protocolo IGRP
 PT
@@ -137,6 +174,16 @@ PT
 En el siguiente enlace se podrán descargar la configuración y representación correspondiente a los protocolos EIGRP y OSPF en Cisco Packet Tracer.
 
 Link de descarga: AQUÍ IRÍA EL LINK
+
+
+
+
+
+
+
+
+
+
 
 ***
 ![line] 
